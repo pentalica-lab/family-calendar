@@ -1204,7 +1204,7 @@
       /* 祝日カレンダー（日本の祝日）の既知ID。カレンダー一覧にあればそちらを優先する。
          ファミリーカレンダーと祝日の2つを、常にまとめてデフォルト表示する。 */
       const HOLIDAY_CALENDAR_ID = "ja.japanese#holiday@group.v.calendar.google.com";
-      const SCOPES = "openid https://www.googleapis.com/auth/calendar.events https://www.googleapis.com/auth/calendar.readonly";
+      const SCOPES = "openid email https://www.googleapis.com/auth/calendar.events https://www.googleapis.com/auth/calendar.readonly";
       /* リダイレクト方式の戻り先（GCP側に承認済みリダイレクトURIとして登録する） */
       const REDIRECT_URI = "https://pentalica-lab.github.io/family-calendar/";
       const AUTH_ENDPOINT = "https://accounts.google.com/o/oauth2/v2/auth";
